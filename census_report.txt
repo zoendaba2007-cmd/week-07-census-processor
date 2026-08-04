@@ -1,0 +1,18 @@
+South African Census Report
+===================================
+
+Total Population: 60,500,000
+Average Area: 135,645.78 km²
+Most Populated: Gauteng
+Least Populated: Northern Cape
+
+Population Density Ranking
+1. Gauteng - 880.18 people/km²
+2. KwaZulu-Natal - 121.87 people/km²
+3. Mpumalanga - 61.44 people/km²
+4. Western Cape - 57.16 people/km²
+5. Limpopo - 46.92 people/km²
+6. Eastern Cape - 39.65 people/km²
+7. North West - 39.09 people/km²
+8. Free State - 22.34 people/km²
+9. Northern Cape - 3.49 people/km²
